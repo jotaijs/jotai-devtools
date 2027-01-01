@@ -28,7 +28,7 @@
 
 ## ☝️ Prerequisites
 
-- Jotai version `>=v3.0.0`
+- Jotai version `>=v3.2.0`
 - React version `>=18.0.0`
 
 ## 📦 Setup
